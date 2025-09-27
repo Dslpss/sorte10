@@ -1,0 +1,46 @@
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Arquivos de ambiente virtual
+venv/
+ENV/
+
+# Arquivos de log
+*.log
+logs/
+
+# Arquivos de banco de dados
+*.db
+*.sqlite3
+
+# Arquivos de imagem gerados
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Diretórios de dados
+dataraw/
+dataprocessed/
+
+# Arquivos de configuração local
+.env
